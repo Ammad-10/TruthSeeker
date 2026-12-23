@@ -1,0 +1,22 @@
+# Secrets and local data
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite*
+
+# Datasets and training checkpoints
+data/
+**/checkpoint-*/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Frontend
+node_modules/
+dist/
+*.local
+
+.DS_Store

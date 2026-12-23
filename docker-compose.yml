@@ -1,0 +1,19 @@
+services:
+  truthseeker-api:
+    build:
+      context: ./truthseeker
+      dockerfile: deployment/Dockerfile
+    container_name: truthseeker-api
+    restart: unless-stopped
+    env_file:
+      - ./truthseeker/deployment/.env
+    environment:
+      MODEL_PATH: /app/model
+    volumes:
+      - ./truthseeker/model_output/final_model:/app/model:ro
+      - huggingface-cache:/root/.cache/huggingface
+    ports:
+      - "127.0.0.1:5000:5000"
+
+volumes:
+  huggingface-cache:

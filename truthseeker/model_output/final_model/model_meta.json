@@ -1,0 +1,65 @@
+{
+  "model": "distilbert-base-uncased",
+  "lora": true,
+  "lora_rank": 8,
+  "max_length": 256,
+  "label2id": {
+    "FAKE": 0,
+    "REAL": 1
+  },
+  "id2label": {
+    "0": "FAKE",
+    "1": "REAL"
+  },
+  "epochs": 1.0,
+  "training_rows": {
+    "fakenewsnet": 8087,
+    "isot": 10852,
+    "isot_headline": 2631,
+    "liar": 9018,
+    "welfake": 5140,
+    "welfake_headline": 1180
+  },
+  "results": {
+    "test_fakenewsnet": {
+      "n": 1013,
+      "accuracy": 0.7196,
+      "macro_f1": 0.7189,
+      "auc": 0.7958,
+      "fake_found": 0.6713,
+      "real_accepted": 0.7677
+    },
+    "test_isot": {
+      "n": 1500,
+      "accuracy": 0.9727,
+      "macro_f1": 0.9727,
+      "auc": 0.998,
+      "fake_found": 0.9502,
+      "real_accepted": 0.9959
+    },
+    "test_liar": {
+      "n": 1127,
+      "accuracy": 0.5759,
+      "macro_f1": 0.5738,
+      "auc": 0.6104,
+      "fake_found": 0.5062,
+      "real_accepted": 0.6454
+    },
+    "test_welfake": {
+      "n": 1500,
+      "accuracy": 0.862,
+      "macro_f1": 0.8615,
+      "auc": 0.9471,
+      "fake_found": 0.9251,
+      "real_accepted": 0.7992
+    },
+    "holdout": {
+      "n": 1500,
+      "accuracy": 0.746,
+      "macro_f1": 0.74,
+      "auc": 0.8872,
+      "fake_found": 0.9082,
+      "real_accepted": 0.5876
+    }
+  }
+}
