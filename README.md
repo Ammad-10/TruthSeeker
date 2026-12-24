@@ -59,7 +59,7 @@ The tests in `truthseeker/tests` cover each of these mistakes.
 - Short claims are close to guessing (57.6% on LIAR).
 - On the separate collection it finds 91% of fake articles but wrongly flags 41% of real ones, so it is too suspicious of unfamiliar sources.
 - The training data is mostly US political and celebrity news in English from about 2015 to 2018.
-- The current weights come from one epoch on a CPU with a sample of 16,000 articles. A full GPU run should do better.
+- The first version was trained on AWS SageMaker. The current weights come from one epoch on a CPU with a sample of 16,000 articles, so a full GPU run should do better.
 
 ## Run it
 
